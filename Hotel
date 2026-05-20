@@ -1,0 +1,100 @@
+# 🏨 Hotel Room Booking System
+
+A console-based hotel management simulation written in Java. Built as a clean, beginner-friendly project to practice **OOP principles**, **ArrayList management**, and **user input handling** — no external libraries needed.
+
+---
+
+What it does:
+
+You play the role of a hotel front desk agent. From the console you can:
+
+- 📋 View all rooms and their current status
+- 🔍 Filter available rooms by type (Single, Double, Suite)
+- ✅ Book a room for a guest with a custom number of nights
+- 🧾 Get a formatted receipt with booking ID and total cost
+- 🚪 Check guests out using their booking ID
+- 📊 View full booking history and total revenue
+- 📈 Check current hotel occupancy
+
+---
+
+Project structure
+
+```
+HotelBookingSystem/
+└── src/
+    └── hotel/
+        ├── Main.java      ← Entry point, handles the menu loop
+        ├── Hotel.java     ← Manages all rooms and booking logic
+        ├── Room.java      ← Represents a single room
+        └── Booking.java   ← Represents a confirmed reservation
+```
+
+---
+
+## How to run
+
+**Option 1 — Terminal**
+```bash
+cd src
+javac hotel/*.java
+java hotel.Main
+```
+
+**Option 2 — IDE (IntelliJ / Eclipse / VS Code)**
+1. Open the `src` folder as the source root
+2. Run `hotel/Main.java`
+
+> Requires Java 14+ (uses switch expressions)
+
+---
+
+Sample output
+
+```
+  ╔══════════════════════════════════════════╗
+  ║       SUNSET GRAND HOTEL — SYSTEM        ║
+  ║         Front Desk Console v1.0          ║
+  ╚══════════════════════════════════════════╝
+
+  ┌─────────────────────────────┐
+  │          MAIN MENU          │
+  ├─────────────────────────────┤
+  │  1. View all rooms          │
+  │  2. View available rooms    │
+  │  3. Book a room             │
+  │  4. Check out               │
+  │  5. Booking history         │
+  │  6. Occupancy summary       │
+  │  0. Exit                    │
+  └─────────────────────────────┘
+```
+
+---
+
+ Concepts practiced
+
+| Concept | Where |
+|---|---|
+| Classes & Objects | `Room`, `Booking`, `Hotel` |
+| Encapsulation | Private fields + getters |
+| ArrayList | Room list, booking history |
+| Input validation | `readInt()` in `Main` |
+| String formatting | `printf` throughout |
+| Static counter | Auto-incrementing booking IDs |
+
+---
+
+Possible extensions
+
+If you want to take this further:
+- [ ] Save/load bookings from a `.txt` or `.csv` file
+- [ ] Add check-in and check-out dates
+- [ ] Add room search by price range
+- [ ] Build a simple GUI with Java Swing
+- [ ] Connect to a SQLite database
+
+---
+ Author
+
+Made by Darshita.darshita-08-26
